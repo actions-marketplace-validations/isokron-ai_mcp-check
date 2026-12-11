@@ -1,11 +1,11 @@
 {
-  "from": "the isokron.ai/mcp-check web checker",
-  "rubric_version": "2.2.0",
+  "from": "isokron-ai/mcp-check engine/ (the source; the isokron.ai web checker inlines engine/core.js from a release tag with its own sync script)",
+  "rubric_version": "2.3.0",
   "files": [
     {
       "path": "core.js",
       "source": "core.js",
-      "sha256": "32b8a375a8f300fe5b34d424bdbf4b6064057c164c0584ca7771f6bf195f10f5"
+      "sha256": "5c0272550fb1088db6b53c9771ab26dc851c570caee351b28ebe130037e7ab8b"
     },
     {
       "path": "vendor/ajv2020.min.js",
